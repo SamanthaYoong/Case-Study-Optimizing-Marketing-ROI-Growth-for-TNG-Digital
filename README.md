@@ -1,4 +1,4 @@
-#  Case Study: Optimizing Retention & Growth for TNG Digital
+#  Case Study: Optimizing Retention & Growth for TNG Digital Payment Product
 
 ## 📈 Context  
 TNG Digital operates in Malaysia’s competitive digital payments market, where eWallets like **GrabPay, Boost, and ShopeePay** aggressively compete for user adoption.  
